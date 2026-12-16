@@ -1,0 +1,13 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index d5353eac..6e6a4a3d 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -110,3 +110,8 @@ add_subdirectory(src/artery)
+ if(EXISTS ${PROJECT_SOURCE_DIR}/scenarios)
+     add_subdirectory(scenarios)
+ endif()
++
++option(WITH_DENM_TESTS "Build focused DENM receiver and security regression tests" ON)
++if(WITH_DENM_TESTS)
++    add_subdirectory(tests/denm)
++endif()

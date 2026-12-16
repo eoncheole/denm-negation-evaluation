@@ -1,0 +1,9 @@
+<net version="1.16" junctionCornerDetail="5" limitTurnSpeed="5.50">
+ <location netOffset="-600000.00,-5700000.00" convBoundary="0.00,-30.00,3000.00,30.00" origBoundary="600000.00,5699970.00,603000.00,5700030.00" projParameter="+proj=utm +zone=31 +datum=WGS84 +units=m +no_defs"/>
+ <edge id="motorway" from="start" to="end" priority="10">
+  <lane id="motorway_0" index="0" speed="27.78" length="3000.00" shape="0.00,-1.60 3000.00,-1.60"/>
+  <lane id="motorway_1" index="1" speed="27.78" length="3000.00" shape="0.00,1.60 3000.00,1.60"/>
+ </edge>
+ <junction id="start" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="0.00,-3.20 0.00,3.20"/>
+ <junction id="end" type="dead_end" x="3000.00" y="0.00" incLanes="motorway_0 motorway_1" intLanes="" shape="3000.00,-3.20 3000.00,3.20"/>
+</net>

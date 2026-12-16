@@ -1,0 +1,1 @@
+<routes><vType id="approach" accel="2.6" decel="4.5" sigma="0.5" length="5" minGap="2.5" maxSpeed="27.78" speedFactor="1.0" speedDev="0.0"/><route id="approachRoute" edges="motorway"/><flow id="normal" type="approach" route="approachRoute" begin="0" end="90" period="12" departLane="free" departSpeed="max"/></routes>
